@@ -14,6 +14,10 @@ CONTENTS・DESIGNテンプレートおよびユーザー提供の検品Excelか�
 
 Claude制作では [必須3スキルの起動・適用ルール](CLAUDE_REQUIRED_SKILLS.md) を確認します。
 
+## KS Full Overlay 専用スキル
+
+[ks-full-overlay](skills/ks-full-overlay/SKILL.md) を標準手順として登録しています。Claude Code、Codex、Antigravity用の読み込み先にも同内容を配置しています。変更時は原本を先に更新し、各読み込み先へ同期してください。ChatGPT Projectへ登録する指示文は [CHATGPT_PROJECT_INSTRUCTIONS.md](CHATGPT_PROJECT_INSTRUCTIONS.md) にあります。
+
 ## 公開必須のブランド素材
 
 新規サイトの制作時には、[ファビコン・背景透過PNGロゴの必須標準](BRAND_ASSETS_STANDARD.md) を適用します。設定と本番確認が済まない限り公開完了扱いにしません。素材の実体は各サイト側で管理し、本Masterに画像ファイルを置きません。
